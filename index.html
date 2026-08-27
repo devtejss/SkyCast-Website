@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>SkyCast — Modern Desktop Weather App</title>
+
+    <meta name="description"
+        content="SkyCast is a beautiful desktop weather application built with Python. Get real-time weather forecasts with a modern interface for Windows and Linux." />
+
+    <meta name="keywords"
+        content="SkyCast, Weather App, Python, Desktop Weather, Forecast, Windows Weather App" />
+
+    <meta name="author" content="Tejas Jadhav" />
+
+    <link rel="icon" href="assets/logo.ico" />
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img src="assets/logo.png" alt="SkyCast Logo">
+
+            <span>SkyCast</span>
+
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#features">Features</a>
+
+            <a href="#screenshots">Screenshots</a>
+
+            <a href="#install">Install</a>
+
+            <a href="#faq">FAQ</a>
+
+        </nav>
+
+        <div class="nav-buttons">
+
+            <a href="https://github.com/devtejss/SkyCast" target="_blank" class="github-btn">
+                <i class="ri-github-fill"></i>
+            </a>
+
+            <a href="#download" class="download-nav">
+                Download
+            </a>
+
+        </div>
+
+        <div class="menu-icon">
+            <i class="ri-menu-3-line"></i>
+        </div>
+
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-left">
+
+            <div class="badge">
+                🌤 Version 2.0 • Available for Windows
+            </div>
+
+            <h1>
+                Beautiful Weather.
+                <span>Simple Experience.</span>
+            </h1>
+
+            <p>
+                SkyCast is a modern desktop weather application built with Python,
+                featuring a clean UI, real-time forecasts, humidity, wind speed,
+                pressure, sunrise & sunset, and much more.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#download" class="primary-btn">
+                    <i class="ri-download-cloud-2-fill"></i>
+                    Download for Windows
+                </a>
+
+                <a href="https://github.com/devtejss/SkyCast"
+                    target="_blank"
+                    class="secondary-btn">
+
+                    <i class="ri-github-fill"></i>
+
+                    View Source
+
+                </a>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <h2>100%</h2>
+                    <span>Free</span>
+                </div>
+
+                <div class="stat">
+                    <h2>Live</h2>
+                    <span>Weather API</span>
+                </div>
+
+                <div class="stat">
+                    <h2>Python</h2>
+                    <span>Desktop App</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- HERO WEATHER CARD -->
+
+        <div class="hero-right">
+
+            <div class="weather-card">
+
+                <div class="weather-top">
+
+                    <span>📍 Nashik, India</span>
+
+                    <span class="live-dot">LIVE</span>
+
+                </div>
+
+                <div class="weather-center">
+
+                    <div class="icon">☀️</div>
+
+                    <h1>29°C</h1>
+
+                    <p>Clear Sky</p>
+
+                    <span>Feels like 31°C</span>
+
+                </div>
+
+                <div class="weather-grid">
+
+                    <div class="weather-item">
+                        <i class="ri-drop-fill"></i>
+                        <small>Humidity</small>
+                        <h3>67%</h3>
+                    </div>
+
+                    <div class="weather-item">
+                        <i class="ri-windy-fill"></i>
+                        <small>Wind</small>
+                        <h3>3.2 m/s</h3>
+                    </div>
+
+                    <div class="weather-item">
+                        <i class="ri-eye-fill"></i>
+                        <small>Visibility</small>
+                        <h3>10 km</h3>
+                    </div>
+
+                    <div class="weather-item">
+                        <i class="ri-compass-3-fill"></i>
+                        <small>Pressure</small>
+                        <h3>1012 hPa</h3>
+                    </div>
+
+                </div>
+
+                <div class="sun-row">
+
+                    <div>
+                        🌅 Sunrise
+                        <strong>06:15 AM</strong>
+                    </div>
+
+                    <div>
+                        🌇 Sunset
+                        <strong>06:52 PM</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES PREVIEW ================= -->
+
+    <section class="mini-preview">
+
+        <div class="mini-card">
+            🌤 Real-Time Forecast
+        </div>
+
+        <div class="mini-card">
+            💨 Wind Speed
+        </div>
+
+        <div class="mini-card">
+            🌅 Sunrise & Sunset
+        </div>
+
+        <div class="mini-card">
+            🌡 Feels Like Temperature
+        </div>
+
+        <div class="mini-card">
+            💧 Humidity & Visibility
+        </div>
+
+        <div class="mini-card">
+            📦 Windows Installer
+        </div>
+
+    </section>
+    <!-- ================= FEATURES ================= -->
+
+    <section class="features" id="features">
+
+        <div class="section-title">
+            <span>FEATURES</span>
+            <h2>Everything You Need In One Weather App</h2>
+            <p>
+                SkyCast gives you accurate weather information with a beautiful desktop interface.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <i class="ri-cloud-fill"></i>
+                <h3>Real-Time Weather</h3>
+                <p>Get current weather conditions instantly using OpenWeather API.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="ri-temp-hot-fill"></i>
+                <h3>Temperature Details</h3>
+                <p>Current temperature, feels like, maximum and minimum temperature.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="ri-drop-fill"></i>
+                <h3>Humidity & Pressure</h3>
+                <p>Live humidity percentage and atmospheric pressure information.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="ri-windy-fill"></i>
+                <h3>Wind Speed</h3>
+                <p>View wind speed and direction in real time.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="ri-sun-fill"></i>
+                <h3>Sunrise & Sunset</h3>
+                <p>Beautifully displayed sunrise and sunset timings.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="ri-layout-grid-fill"></i>
+                <h3>Modern Desktop UI</h3>
+                <p>Clean dark interface built with Python and CustomTkinter.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SCREENSHOTS ================= -->
+
+    <section class="screenshots" id="screenshots">
+
+        <div class="section-title">
+            <span>SCREENSHOTS</span>
+            <h2>Beautiful Interface</h2>
+        </div>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="assets/1.png" alt="SkyCast Screenshot">
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/2.png" alt="SkyCast Screenshot">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= INSTALLATION ================= -->
+
+    <section class="install" id="install">
+
+        <div class="section-title">
+            <span>INSTALLATION</span>
+            <h2>Install SkyCast In Minutes</h2>
+        </div>
+
+        <div class="install-grid">
+
+            <div class="install-card">
+
+                <i class="ri-windows-fill"></i>
+
+                <h3>Windows</h3>
+
+                <ol>
+                    <li>Download SkyCast .</li>
+                    <li>Run <strong>SkyCast.exe</strong>.</li>
+                    <li>Launch SkyCast.</li>
+                </ol>
+
+            </div>
+
+            <div class="install-card">
+
+                <i class="ri-ubuntu-fill"></i>
+
+                <h3>Ubuntu / Linux</h3>
+
+                <ol>
+                    <li>Clone the GitHub repository.</li>
+                    <li>Install Python 3.</li>
+                    <li>Install required packages.</li>
+                    <li>Run <strong>python3 main.py</strong>.</li>
+                </ol>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FAQ ================= -->
+
+    <section class="faq" id="faq">
+
+        <div class="section-title">
+            <span>FAQ</span>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is SkyCast free?
+                    <i class="ri-add-line"></i>
+                </button>
+
+                <div class="faq-answer">
+                    <p>Yes. SkyCast is completely free to download and use.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Which operating systems are supported?
+                    <i class="ri-add-line"></i>
+                </button>
+
+                <div class="faq-answer">
+                    <p>Currently Windows is officially supported. Ubuntu/Linux can run the Python version.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Does SkyCast need an internet connection?
+                    <i class="ri-add-line"></i>
+                </button>
+
+                <div class="faq-answer">
+                    <p>Yes. SkyCast fetches live weather information from OpenWeatherMap.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is SkyCast open source?
+                    <i class="ri-add-line"></i>
+                </button>
+
+                <div class="faq-answer">
+                    <p>Yes. The complete source code is available on GitHub.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= DOWNLOAD CTA ================= -->
+
+    <section class="download" id="download">
+
+        <div class="download-card">
+
+            <h2>Download SkyCast Today</h2>
+
+            <p>
+                Experience beautiful real-time weather forecasts on your desktop with SkyCast.
+            </p>
+
+            <div class="download-buttons">
+
+                <a href="https://github.com/devtejss/SkyCast/releases/download/v2.0.0/SkyCast.exe"
+                    target="_blank"
+                    class="primary-btn">
+
+                    <i class="ri-download-cloud-fill"></i>
+
+                    Download for Windows 
+
+                </a>
+
+                <a href="https://github.com/devtejss/SkyCast"
+                    target="_blank"
+                    class="secondary-btn">
+
+                    <i class="ri-github-fill"></i>
+
+                    GitHub Repository
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <img src="assets/logo.png" alt="">
+            <h2>SkyCast</h2>
+        </div>
+
+        <p>
+            Modern Weather Application built with Python & CustomTkinter.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#features">Features</a>
+
+            <a href="#install">Installation</a>
+
+            <a href="https://github.com/devtejss/SkyCast" target="_blank">GitHub</a>
+
+        </div>
+
+        <div class="footer-social">
+
+            <a href="https://github.com/devtejss" target="_blank">
+                <i class="ri-github-fill"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 SkyCast 
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
